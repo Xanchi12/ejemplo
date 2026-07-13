@@ -1,0 +1,204 @@
+/* Estilos básicos */
+:root {
+    --bg: #f5f7fb;
+    --card: #ffffff;
+    --text: #1f2937;
+    --muted: #6b7280;
+    --primary: #2563eb;
+    --primary-dark: #1d4ed8;
+    --border: #d1d5db;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+.container {
+    width: min(1100px, calc(100% - 2rem));
+    margin: 0 auto;
+}
+
+button,
+a.button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.9rem 1.6rem;
+    border-radius: 999px;
+    border: none;
+    background-color: var(--primary);
+    color: #fff;
+    text-decoration: none;
+    font-weight: 600;
+    transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+a.button:hover,
+button:hover {
+    background-color: var(--primary-dark);
+    transform: translateY(-1px);
+}
+
+.site-header {
+    padding: 5rem 0 4rem;
+    background: linear-gradient(135deg, #2563eb 0%, #60a5fa 100%);
+    color: #ffffff;
+}
+
+.site-header .container {
+    display: grid;
+    gap: 1.5rem;
+}
+
+.site-header h1 {
+    font-size: clamp(2.5rem, 5vw, 4rem);
+    line-height: 1.05;
+    max-width: 10ch;
+}
+
+.site-header p {
+    max-width: 42rem;
+    font-size: 1.05rem;
+    color: rgba(255, 255, 255, 0.9);
+}
+
+main {
+    padding: 3rem 0 2rem;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1.5rem;
+    margin-bottom: 2.5rem;
+}
+
+.card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 1rem;
+    padding: 1.8rem;
+    box-shadow: 0 14px 35px rgba(15, 23, 42, 0.08);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 20px 45px rgba(15, 23, 42, 0.12);
+}
+
+.card h2 {
+    margin-bottom: 0.75rem;
+    font-size: 1.35rem;
+}
+
+.card p {
+    color: var(--muted);
+}
+
+.about {
+    background: #ffffff;
+    border: 1px solid var(--border);
+    border-radius: 1rem;
+    padding: 2rem;
+    box-shadow: 0 12px 30px rgba(15, 23, 42, 0.06);
+}
+
+.about h2 {
+    margin-bottom: 1rem;
+    font-size: 1.9rem;
+}
+
+.about p {
+    color: var(--muted);
+    font-size: 1rem;
+}
+
+.site-footer {
+    text-align: center;
+    padding: 2rem 0;
+    color: var(--muted);
+}
+
+@media (max-width: 640px) {
+    .site-header {
+        padding: 3.5rem 0 2.5rem;
+    }
+
+    .site-header h1 {
+        font-size: 2.5rem;
+    }
+
+    .cards {
+        gap: 1rem;
+    }
+
+    .about {
+        padding: 1.5rem;
+    }
+}
+
+.form-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 1rem;
+    padding: 2rem;
+    box-shadow: 0 14px 35px rgba(15, 23, 42, 0.08);
+}
+
+.form-row {
+    display: grid;
+    gap: 0.75rem;
+    margin-bottom: 1.25rem;
+}
+
+.form-row label {
+    font-weight: 600;
+    color: var(--text);
+}
+
+.form-row input,
+.form-row textarea {
+    width: 100%;
+    padding: 0.95rem 1rem;
+    border: 1px solid var(--border);
+    border-radius: 0.85rem;
+    background: #f9fafb;
+    color: var(--text);
+    font: inherit;
+}
+
+.form-row input:focus,
+.form-row textarea:focus {
+    outline: 2px solid rgba(37, 99, 235, 0.25);
+    border-color: var(--primary);
+    background: #ffffff;
+}
+
+.form-actions {
+    text-align: right;
+}
+
+@media (max-width: 640px) {
+    .form-actions {
+        text-align: center;
+    }
+}
